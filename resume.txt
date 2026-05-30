@@ -1,0 +1,32 @@
+Vinayak Singh
+Email: thanosvinayak@gmail.com
+Location: Neustadt bei Coburg
+
+Summary:
+Aspiring engineer with a background in school and university study, passionate about creating clean, user-friendly websites and effective digital experiences.
+
+Skills:
+- HTML
+- CSS
+- JavaScript
+- Wix Studio
+- UI/UX design
+- Responsive web development
+
+Experience:
+- Built multiple portfolio sites and web presentations using modern design patterns.
+- Delivered responsive layouts with strong focus on usability and polish.
+
+Education:
+- School education with a strong foundation in engineering and problem-solving.
+- University studies that strengthened technical and design skills.
+
+Projects:
+- Wix Studio portfolio website
+- Professional showcase website
+- Interactive portfolio UI
+- Contact and social engagement systems
+
+Contact:
+Email: thanosvinayak@gmail.com
+LinkedIn: https://www.linkedin.com/in/vinayak-singhop
