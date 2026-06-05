@@ -1,32 +1,60 @@
+Lebenslauf – Vinayak Singh
+
 Vinayak Singh
-Email: thanosvinayak@gmail.com
-Location: Neustadt bei Coburg
+Neustadt bei Coburg, Deutschland
+E-Mail: vinayaksinghop89@gmail.com
+Telefon: 0151 750 48 345
+Portfolio: https://thanosvinayak-oss.github.io/portfoliovinayak/
+GitHub: https://github.com/thanosvinayak-oss
 
-Summary:
-Aspiring engineer with a background in school and university study, passionate about creating clean, user-friendly websites and effective digital experiences.
+PERSÖNLICHES PROFIL
+Motivierter und technisch versierter Webentwickler mit Schwerpunkt auf modernen Websites, AI-gestützten Systemen und Automatisierungslösungen. Ich kombiniere Design, Technik und Business-Verständnis, um digitale Lösungen zu entwickeln, die Unternehmen effizienter machen und messbare Ergebnisse liefern. Besonders interessiert an Webentwicklung, Automatisierung, Immobilien-Digitalisierung und modernen User-Erlebnissen.
 
-Skills:
-- HTML
-- CSS
-- JavaScript
-- Wix Studio
-- UI/UX design
-- Responsive web development
+FÄHIGKEITEN & KOMPETENZEN
+Technische Fähigkeiten
+- Webentwicklung: HTML, CSS, JavaScript, Next.js
+- UI/UX Design: moderne Layouts, Responsive Design
+- Automatisierung: AI-Chatbots, CRM-Flows, E-Mail-Automationen
+- Tools: Git, GitHub, Vercel, Wix Studio
+- Performance-Optimierung & SEO
+- API-Integration & Datenverarbeitung
 
-Experience:
-- Built multiple portfolio sites and web presentations using modern design patterns.
-- Delivered responsive layouts with strong focus on usability and polish.
+Soft Skills
+- Zuverlässig & verantwortungsbewusst
+- Stark in Kommunikation & Präsentation
+- Schnelle Auffassungsgabe
+- Teamfähig & lösungsorientiert
+- Professionelles Auftreten
 
-Education:
-- School education with a strong foundation in engineering and problem-solving.
-- University studies that strengthened technical and design skills.
+PROJEKTE (AUSWAHL)
+Portfolio Website – Persönliches Projekt
+Moderne, schnelle und vollständig responsive Entwickler-Website. Fokus auf Design, Struktur und professionelle Präsentation.
 
-Projects:
-- Wix Studio portfolio website
-- Professional showcase website
-- Interactive portfolio UI
-- Contact and social engagement systems
+Wix Studio Business Websites
+Erstellung mehrerer professioneller Unternehmensseiten mit Fokus auf Branding, Struktur und Nutzerführung.
 
-Contact:
-Email: thanosvinayak@gmail.com
-LinkedIn: https://www.linkedin.com/in/vinayak-singhop
+AI-Chatbot & Automations-Demos
+Entwicklung von Chatbot-Konzepten, Lead-Flows und CRM-Strukturen für kleine Unternehmen.
+
+AUSBILDUNG
+Staatliche Realschule Neustadt bei Coburg
+Realschulabschluss (laufend)
+Schwerpunkte: Mathematik, Physik, Technik
+
+BERUFLICHE ZIELE
+- Weiterentwicklung im Bereich Webentwicklung & Automatisierung
+- Aufbau eines professionellen Kundenportfolios
+- Spezialisierung auf digitale Lösungen für Immobilien, Gastronomie und lokale Unternehmen
+- Einstieg in den Bereich Aerospace Engineering mit Fokus auf Technik, Innovation und High-Performance-Systeme
+- Langfristig: Full-Stack-Entwicklung & AI-gestützte Systeme
+
+SPRACHEN
+- Englisch: fließend
+- Deutsch: gut, in aktiver Verbesserung
+
+INTERESSEN
+- Webentwicklung & Design
+- AI & Automatisierung
+- Immobilien & Business
+- Fußball
+- Kreative Projekte
